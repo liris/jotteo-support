@@ -4,26 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jotteo Help</title>
-<link rel="stylesheet" href="style.css?v=ff09af2d">
+<link rel="stylesheet" href="style.css?v=a35f3ba5">
 <link rel="icon" href="icon.png">
 <link rel="alternate" hreflang="ja" href="help.html">
-<script src="lang.js?v=e5487996"></script>
+<link rel="alternate" hreflang="ko" href="help-ko.html">
+<link rel="alternate" hreflang="zh-Hant" href="help-zh-hant.html">
+<script src="lang.js?v=88860a5c"></script>
 </head>
 <body>
 <main>
 <header class="site">
 <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Jotteo</a>
 <nav class="pages" aria-label="Pages"><a href="use-cases.html#en">Ways to use</a><a href="help-en.html" aria-current="page">Help</a><a href="index.html#en">Support</a><a href="privacy.html#en">Privacy Policy</a></nav>
-<div class="lang"><a href="help.html" data-switch-lang="ja" lang="ja" hreflang="ja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>日本語</a></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>English</summary><ul><li><a href="help.html" data-switch-lang="ja" lang="ja" hreflang="ja">日本語</a></li><li><a href="help-en.html" data-switch-lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="help-ko.html" data-switch-lang="ko" lang="ko" hreflang="ko">한국어</a></li><li><a href="help-zh-hant.html" data-switch-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details>
 </header>
 
 <h1>Help</h1>
 <p>How to use Jotteo. In the app, press <kbd>F1</kbd> to open this page, and <kbd>Ctrl</kbd>+<kbd>/</kbd> to see all keyboard shortcuts.</p>
-<p>Jotteo works the same on Windows and iPad. What is different on iPad is collected in “<a href="#ipad">Using Jotteo on iPad</a>”.</p>
+<p>Jotteo works the same on Windows, iPad and Mac. What is different on iPad is collected in “<a href="#ipad">Using Jotteo on iPad</a>”, and what is different on Mac in “<a href="#mac">Using Jotteo on Mac</a>”.</p>
 
 <nav class="toc" aria-label="Contents">
 <ol>
 <li><a href="#ipad">Using Jotteo on iPad</a></li>
+<li><a href="#mac">Using Jotteo on Mac</a></li>
 <li><a href="#screens">The screens</a></li>
 <li><a href="#input">Pen, touch and mouse</a></li>
 <li><a href="#tools">Tools</a></li>
@@ -76,6 +79,72 @@
 </ul>
 </section>
 
+<section id="mac">
+<h2>Using Jotteo on Mac</h2>
+<p>Jotteo for Mac (macOS 15 or later, on a Mac with Apple silicon) uses the same notes as the Windows and iPad versions (.jotteo, .jotteolib and .jotteotpl), and its screens and features are the same as on Windows. Here is what is different.</p>
+<h3 id="mac-menu">Menu bar and Dock</h3>
+<ul>
+<li>The menu bar at the top of the screen lists Jotteo’s commands (File, Edit, View, Go, Window and Help). Each item shows its current key, and if you change a key in Settings, the menu shows the new one. Items are dimmed when they can’t be used. Tools (single-letter keys such as <kbd>P</kbd> and <kbd>E</kbd>) are not in the menus; they are on the toolbar</li>
+<li>While Jotteo is running, secondary-click (two-finger click) its Dock icon to choose New note or Quick note</li>
+<li>Double-click a .jotteo, .jotteolib or .jotteotpl file in the Finder, or drop files onto the Dock icon, to open them in Jotteo. Use Open With to import PDFs and images as new notes</li>
+</ul>
+<h3>Keyboard</h3>
+<ul>
+<li>For keyboard shortcuts, read <kbd>Ctrl</kbd> on this page as <kbd>⌘</kbd> (Command) and <kbd>Alt</kbd> as <kbd>⌥</kbd> (Option). In the app, keys are written the Mac way, such as “⇧⌘N”</li>
+<li>Keys that differ from Windows: Help is <kbd>⌘</kbd>+<kbd>?</kbd>, the shortcut list is <kbd>⌘</kbd>+<kbd>/</kbd>, full screen is <kbd>⌃</kbd>+<kbd>⌘</kbd>+<kbd>F</kbd>, back and forward in page history are <kbd>⌘</kbd>+<kbd>[</kbd> and <kbd>⌘</kbd>+<kbd>]</kbd>, previous and next page are <kbd>⌘</kbd>+<kbd>↑</kbd> and <kbd>⌘</kbd>+<kbd>↓</kbd>, redo is <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>Z</kbd>, next and previous tab are <kbd>⌃</kbd>+<kbd>Tab</kbd> and <kbd>⌃</kbd>+<kbd>⇧</kbd>+<kbd>Tab</kbd>, delete is <kbd>delete</kbd>, and quitting is <kbd>⌘</kbd>+<kbd>Q</kbd></li>
+<li>As on Windows, you can change keys under Settings &gt; Keyboard shortcuts. Keys that macOS uses, such as <kbd>⌘</kbd>+<kbd>Q</kbd> and <kbd>⌘</kbd>+<kbd>H</kbd>, can’t be assigned</li>
+<li>As on Windows, keys that create a quick note while you are using another app are assigned under From other apps (see <a href="#global-shortcut">From other apps</a>). On a Mac, combine one of <kbd>⌃</kbd><kbd>⌥</kbd>, <kbd>⌃</kbd><kbd>⇧</kbd>, <kbd>⌥</kbd><kbd>⇧</kbd>, <kbd>⇧</kbd><kbd>⌘</kbd> or <kbd>⌥</kbd><kbd>⌘</kbd> with a letter, a digit or <kbd>F1</kbd>–<kbd>F12</kbd></li>
+</ul>
+<h3>Trackpad and mouse</h3>
+<ul>
+<li>Clicking and dragging on the trackpad works like the left mouse button, so you can write with the selected tool (to stop this, turn off Write with the mouse or trackpad under Settings &gt; Pen and input)</li>
+<li>Scroll with two fingers, pinch to zoom, and click with two fingers for the menu (<kbd>⌃</kbd>-click works too). <kbd>⌘</kbd>+scroll also zooms</li>
+<li>To select a rectangle with the lasso, drag while holding <kbd>⌥</kbd></li>
+</ul>
+<h3>Pen tablets and Apple Pencil with Sidecar</h3>
+<ul>
+<li>With a pen tablet (such as Wacom), pressure and tilt work. Touching with the eraser end of the pen erases, following Pen eraser end in Settings. The pen’s side switch does what you assigned in the tablet driver</li>
+<li>When you use your iPad as a Mac display with Sidecar, you can write with Apple Pencil, with pressure. If you turn on “Enable double tap on Apple Pencil” in the Sidecar settings, double-tap follows Pen double-tap in Settings</li>
+</ul>
+<h3>Windows and full screen</h3>
+<ul>
+<li>Tabs and windows work as on Windows, using Jotteo’s own tab bar. Closing the last window quits Jotteo</li>
+<li>Press <kbd>⌃</kbd>+<kbd>⌘</kbd>+<kbd>F</kbd> or choose Enter Full Screen in the menu for full screen with the header and panels hidden. The green button in the title bar only enlarges the window</li>
+<li>With an external display (including one you mirror to with AirPlay), Present on another screen shows just the page there (see <a href="#presentation">Presenting on another screen</a>)</li>
+</ul>
+<h3>Screenshots, note lock and recording</h3>
+<ul>
+<li>Choose Insert screenshot in the canvas menu to capture an area and place it where you clicked. The first time, macOS asks for Screen Recording permission; allow it, then choose the command again</li>
+<li>Locked notes can be unlocked with Touch ID instead of Windows Hello (on a Mac without Touch ID, with your Mac login password). The setting is called Unlock with Touch ID</li>
+<li>The first time you record, macOS asks for microphone permission. If you didn’t allow it, turn on Jotteo in System Settings &gt; Privacy &amp; Security &gt; Microphone. While recording, your Mac doesn’t go to sleep even if you don’t use it (it does sleep when you close the lid)</li>
+</ul>
+<h3>Handwriting recognition</h3>
+<p>Handwriting recognition, reading text in images, Tidy handwriting and Clean up diagram all run on your Mac (using macOS Vision). If macOS can’t recognize handwriting in the language you chose, Settings &gt; Text recognition says so, and only English handwriting is recognized. Results recognized on Windows or iPad can still be searched.</p>
+<h3>Not available on Mac</h3>
+<ul>
+<li>Changing the library location, taking photos with the camera, importing Word and PowerPoint documents (below), low-latency inking, pen side button and top button settings, pen haptic feedback, finger gestures (Use only pen to write, two-finger tap to undo), and language pack guidance</li>
+</ul>
+<h3>Where notes are stored, and deleting Jotteo</h3>
+<ul>
+<li>Notes are stored in Jotteo’s own storage on your Mac (<code>~/Library/Containers/io.github.liris.jotteo/Data/Library/Application Support/Jotteo/</code>). The location can’t be changed</li>
+<li>Moving Jotteo to the Trash does not delete your notes; they stay on your Mac. If you install Jotteo again, the same notes appear. To delete the notes too, delete the folder above in the Finder</li>
+<li>When you move to a new Mac, back up to a .jotteolib file in Settings &gt; Backup, and use “Restore…” on the new Mac</li>
+</ul>
+<h3>Where automatic backups are saved</h3>
+<ul>
+<li>When you turn on “Automatic backup” in Settings &gt; Backup (or click “Change…” next to “Folder”), you choose a folder. If you choose a synced folder such as iCloud Drive, a copy is also kept in the cloud</li>
+<li>Jotteo remembers the folder you chose and keeps saving there after you restart it</li>
+<li>If Jotteo can’t save there (for example, you disconnected an external disk or deleted the folder), “Last backup” shows “The backup folder can’t be found”. Choose the folder again</li>
+<li>You can’t choose a folder inside Jotteo’s data (inside the <code>Containers</code> folder above)</li>
+<li>Files are named “Jotteo Auto Backup &lt;Mac name&gt; date time.jotteolib”. The Mac name is the name in System Settings &gt; General &gt; Sharing. Only older automatic backups from the same Mac are deleted</li>
+</ul>
+<h3>Word and PowerPoint documents</h3>
+<ul>
+<li>Jotteo for Mac can't import Word or PowerPoint documents. Export the document to PDF from Word or PowerPoint (or Pages or Keynote), then import the PDF</li>
+<li>Word and PowerPoint documents don't appear when you choose files. If you drag one onto the library or a note, Jotteo says "This document couldn't be imported. Export it to PDF from Word or PowerPoint, then import the PDF." (PDFs and images dropped with it are imported)</li>
+</ul>
+</section>
+
 <section id="screens">
 <h2>The screens</h2>
 <h3>Library</h3>
@@ -115,7 +184,7 @@
 <tr><td>Scribble over something with the pen</td><td>Erase the strokes and shapes underneath (when "Scribble to erase" is on in Settings; see <a href="#scribble">Scribble to erase</a>)</td></tr>
 <tr><td>Press the pen's top button (Surface Pen and others)</td><td>Create a quick note</td></tr>
 <tr><td>Double-click the pen's top button</td><td>Switch to the eraser and back (or Previous tool, with Pen double-tap in Settings)</td></tr>
-<tr><td>Drag with one finger</td><td>Scroll</td></tr>
+<tr><td>Drag with one finger</td><td>Scroll (after a flick, the page keeps moving a little after you lift your finger, then stops; touch to stop it)</td></tr>
 <tr><td>Pinch or drag with two fingers</td><td>Zoom or scroll</td></tr>
 <tr><td>Tap with two fingers</td><td>Undo</td></tr>
 <tr><td>Tap with three fingers</td><td>Redo</td></tr>
@@ -252,7 +321,7 @@
 <li><strong>Go to page</strong>: click "2 / 12" at the bottom right or press <kbd>Ctrl</kbd>+<kbd>G</kbd> and type a number. <kbd>PageUp</kbd> / <kbd>PageDown</kbd> go to the previous or next page</li>
 <li><strong>Back and forward</strong>: after jumping to another page from the outline, a thumbnail, a bookmark, the page number, a PDF link or a link you added, press <kbd>Alt</kbd>+<kbd>←</kbd> or click Back at the bottom left to return (<kbd>Alt</kbd>+<kbd>→</kbd> goes forward)</li>
 <li><strong>Bookmarks</strong>: the ribbon at the top right of a page or <kbd>Ctrl</kbd>+<kbd>B</kbd>. Bookmarked pages appear under the Bookmarks tab of the page panel</li>
-<li><strong>Zoom</strong>: 25–800%. Click the zoom level at the bottom right for Fit width, Whole page or 100% (actual size)</li>
+<li><strong>Zoom</strong>: 25–800%. Click the zoom level at the bottom right for Fit width, Whole page or 100% (actual size). At 100%, the page is shown the same size as paper, using the physical size your display reports (an A4 page is about 21 cm wide on screen; on displays and projectors that don’t report their size, it is close to that). When you move the window to another display, the size is adjusted to that display</li>
 <li><strong>Scrolling direction</strong>: under More &gt; Scrolling direction in the header, choose for each note whether pages scroll vertically or flip horizontally one at a time. When flipping, swipe with a finger or press <kbd>←</kbd> / <kbd>→</kbd>. Set the default for notes under Settings &gt; Notes and pages</li>
 <li><strong>Two-page view</strong>: choose More &gt; Two-page view in the header to show two pages side by side. Turn on "Show first page alone" to put page 1 on its own on the right and pair pages 2-3, 4-5 and so on. You can also switch it with "Two-page view" under Settings &gt; Notes and pages (it applies to all notes)</li>
 <li><strong>Search in note</strong> (<kbd>Ctrl</kbd>+<kbd>F</kbd>): finds text in text boxes, handwriting, text in PDFs and text in images, and highlights it in yellow on the page</li>
@@ -351,7 +420,7 @@
 <h3>Open in a new window</h3>
 <p>Right-click a note and choose Open in New Window, or select it and press <kbd>Shift</kbd>+<kbd>Enter</kbd>, to open it in a separate window. Use it to compare two notes side by side or to copy pages between them. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>W</kbd> to close a window. Set "On startup, show" in Settings to "Windows from last time" to reopen the windows, tabs and pages you had open when Jotteo starts next time.</p>
 <h3 id="lock">Lock notes</h3>
-<p>Lock notes with a password to keep others from seeing them. In the library, right-click a note and choose Lock, or choose More &gt; Lock in the header on the note screen. The first time, set a password (4–128 characters). The library has one password, used for every locked note.</p>
+<p>Lock notes with a password to keep others from seeing them. In the library, right-click a note and choose Lock, or choose More &gt; Lock in the header on the note screen. The first time, set a password (4–128 characters). The library has one password, used for every locked note. Password fields don’t use the Japanese input method: even if your input source is set to Japanese, the letters and digits you type are entered as they are.</p>
 <p><strong>The lock protects notes on screen only. It does not encrypt the note files.</strong> It keeps locked notes from being shown in Jotteo, but it can't stop someone from reading the files on your PC directly.</p>
 <ul>
 <li><strong>Open</strong>: to open a locked note, unlock it with the password or Windows Hello (PIN, face, fingerprint and so on). An unlocked note stays unlocked until you close all its tabs, quit Jotteo or lock Windows</li>
@@ -361,6 +430,7 @@
 <li>Notes exported as .jotteo, duplicated or restored from a version as a new note are not locked. Backups (.jotteolib) keep notes locked</li>
 <li><strong>If you forget the password</strong>: under Settings &gt; Notes and pages &gt; Note lock, choose Change password… and verify with Windows Hello to set a new one. Notes are not encrypted, so nothing is lost. This requires Windows Hello, so set up Windows Hello (such as a PIN) in Windows Settings</li>
 <li>To unlock without Windows Hello, turn off "Unlock with Windows Hello" in Settings (you can still use Windows Hello to reset a forgotten password)</li>
+<li><strong>If you see "Incorrect password"</strong>: in the Windows version v1.1 and v1.2, a bug entered each character twice in passwords set or changed with Set password… or Change password… in Settings (typing "abc" saved "aabbcc"). To unlock with such a password, type each character twice (if you pasted the password when you set it, paste it twice in a row). Then set it again with Change password… in Settings (enter it the same way in the current password field, or verify with Windows Hello)</li>
 </ul>
 <h3>Trash</h3>
 <p>Deleted notes and folders go to the Trash and are permanently deleted after 30 days (you can change this to 7 or 90 days or Forever in Settings). Right after deleting, click Undo at the bottom of the screen. In the Trash, you can restore or permanently delete each item.</p>
@@ -380,7 +450,7 @@
 <h3>Handwriting recognition</h3>
 <p>Jotteo reads your handwriting in the background so you can search it. It uses Windows handwriting recognition and runs only on this PC. The contents of your notes are never sent anywhere.</p>
 <ul>
-<li>Under Settings &gt; Text recognition, turn recognition on or off, choose the recognition language (Japanese, English or Japanese + English) and check the progress</li>
+<li>Under Settings &gt; Text recognition, turn recognition on or off, choose the recognition language and check the progress (see <a href="#languages">Display and recognition languages</a>)</li>
 <li>Recognition needs the Windows handwriting language pack for that language. If Settings says it is missing, add it from Open language settings</li>
 <li>The recognized text isn't shown on screen. Messy or misread words may not be found</li>
 </ul>
@@ -426,6 +496,7 @@
 <li>Word headings don't become the note's outline</li>
 <li>Documents that iPad's viewer can't open (some macro-enabled documents and templates, for example), password-protected documents and damaged documents show "Couldn't import"</li>
 </ul>
+<p>Jotteo for Mac can't import Word or PowerPoint documents. Export the document to PDF from Word or PowerPoint (or Pages or Keynote), then import the PDF (see <a href="#mac">Using Jotteo on Mac</a>).</p>
 <h3>Add PDF pages to a note</h3>
 <p>Use Insert PDF below the page panel (at the end), Insert PDF after in a page's menu, or drag a PDF onto the note. To put a blank page in between, just add a page.</p>
 <h3>PDF text and links</h3>
@@ -502,6 +573,13 @@
 <li><strong>Backup</strong>: Automatic backup (folder, frequency and backups to keep), Include settings in backups, and backing up and restoring the library</li>
 <li><strong>Keyboard shortcuts</strong>: keys that work from other apps (quick note), the list of shortcuts, and changing them (see <a href="#shortcuts">Keyboard shortcuts</a>)</li>
 <li><strong>About</strong>: version, open source licenses, privacy policy, the Getting started guide (shows the first-launch guide again), help, support and logs</li>
+</ul>
+<h3 id="languages">Display and recognition languages</h3>
+<ul>
+<li><strong>Display language</strong>: under Settings &gt; General &gt; Language, choose Use system setting, 日本語, English, 한국어 or 繁體中文. The change takes effect at once. With Use system setting, Jotteo goes down your system’s language list and uses the first one that is Japanese, English, Korean or Chinese (Traditional, including Taiwan, Hong Kong and Macau), or English if none is. Chinese (Simplified) is not shown as Traditional Chinese; Jotteo moves on to the next language in the list. On iPad, change it in iPad Settings &gt; Jotteo &gt; Language</li>
+<li><strong>Recognition language</strong>: under Settings &gt; Text recognition &gt; Recognition language, choose the language for reading handwriting and text in images: Use system setting, Japanese, English, Japanese + English, Korean, Korean + English, Chinese (Traditional) or Chinese (Traditional) + English. “+ English” reads in both languages, and search finds either result. Use system setting means that language plus English if the Windows display language (on iPad and Mac, Jotteo’s display language) is Japanese, Korean or Chinese (Traditional), and English otherwise. Changing the language reads every page again</li>
+<li><strong>When a language isn’t available</strong>: if Windows doesn’t have the handwriting language pack or Optical character recognition for the language, Settings &gt; Text recognition tells you (see <a href="#search">Search and text recognition</a>). If iPadOS or macOS can’t recognize handwriting in the language, Jotteo says so and recognizes only English handwriting</li>
+<li>Korean handwriting is read with spaces between words. Convert to text and Tidy handwriting use the result in the language other than English when there is one</li>
 </ul>
 </section>
 
@@ -612,7 +690,7 @@ No. The lock keeps the note from being shown in Jotteo; it does not encrypt the 
 <p><strong>I forgot my lock password.</strong><br>
 Under Settings &gt; Notes and pages &gt; Note lock, choose Change password… and verify with Windows Hello (PIN, face, fingerprint and so on) instead of the current password to set a new one. You won't lose any notes.</p>
 <p><strong>Word or PowerPoint documents won't import.</strong><br>
-Importing Office documents requires a PC with Microsoft Office (Word and PowerPoint) installed. Jotteo uses Word or PowerPoint on your PC to convert the document to PDF. Excel and other documents can't be imported (see <a href="#office">Import Word and PowerPoint documents</a>).</p>
+Importing Office documents requires a PC with Microsoft Office (Word and PowerPoint) installed. Jotteo uses Word or PowerPoint on your PC to convert the document to PDF. Excel and other documents can't be imported (see <a href="#office">Import Word and PowerPoint documents</a>). Jotteo for Mac can't import Word or PowerPoint documents, so export them to PDF first.</p>
 <p><strong>I can't take a photo with the camera.</strong><br>
 Check that camera access is on under Windows Settings &gt; Privacy &amp; security &gt; Camera.</p>
 <p><strong>The eraser doesn't erase text boxes or images.</strong><br>

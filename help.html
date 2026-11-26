@@ -4,26 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jotteo ヘルプ</title>
-<link rel="stylesheet" href="style.css?v=ff09af2d">
+<link rel="stylesheet" href="style.css?v=a35f3ba5">
 <link rel="icon" href="icon.png">
 <link rel="alternate" hreflang="en" href="help-en.html">
-<script src="lang.js?v=e5487996"></script>
+<link rel="alternate" hreflang="ko" href="help-ko.html">
+<link rel="alternate" hreflang="zh-Hant" href="help-zh-hant.html">
+<script src="lang.js?v=88860a5c"></script>
 </head>
 <body>
 <main>
 <header class="site">
 <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Jotteo</a>
 <nav class="pages" aria-label="ページ"><a href="use-cases.html#ja">使い方の事例</a><a href="help.html" aria-current="page">ヘルプ</a><a href="index.html#ja">サポート</a><a href="privacy.html#ja">プライバシーポリシー</a></nav>
-<div class="lang"><a href="help-en.html" data-switch-lang="en" lang="en" hreflang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>English</a></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>日本語</summary><ul><li><a href="help.html" data-switch-lang="ja" hreflang="ja" aria-current="true">日本語</a></li><li><a href="help-en.html" data-switch-lang="en" lang="en" hreflang="en">English</a></li><li><a href="help-ko.html" data-switch-lang="ko" lang="ko" hreflang="ko">한국어</a></li><li><a href="help-zh-hant.html" data-switch-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details>
 </header>
 
 <h1>ヘルプ</h1>
 <p>Jotteo（ジョッティオ）の使い方をまとめています。アプリの中で <kbd>F1</kbd> を押すと、このページを開きます。キーボードのショートカットは、<kbd>Ctrl</kbd>+<kbd>/</kbd> を押すと一覧できます。</p>
-<p>Windows 版と iPad 版の使い方は同じです。iPad で違うところは「<a href="#ipad">iPad で使うとき</a>」にまとめています。</p>
+<p>Windows 版・iPad 版・Mac 版の使い方は同じです。iPad で違うところは「<a href="#ipad">iPad で使うとき</a>」、Mac で違うところは「<a href="#mac">Mac で使うとき</a>」にまとめています。</p>
 
 <nav class="toc" aria-label="目次">
 <ol>
 <li><a href="#ipad">iPad で使うとき</a></li>
+<li><a href="#mac">Mac で使うとき</a></li>
 <li><a href="#screens">画面の見方</a></li>
 <li><a href="#input">ペン・指・マウスの使い方</a></li>
 <li><a href="#tools">ツール</a></li>
@@ -76,6 +79,72 @@
 </ul>
 </section>
 
+<section id="mac">
+<h2>Mac で使うとき</h2>
+<p>Mac 版（macOS 15 以降、Apple シリコンの Mac）は、Windows 版・iPad 版と同じノート（.jotteo・.jotteolib・.jotteotpl）を使い、画面と機能は Windows 版と同じです。違うところをまとめます。</p>
+<h3 id="mac-menu">メニューバーと Dock</h3>
+<ul>
+<li>画面の上のメニューバーに、Jotteo の操作を並べています（ファイル・編集・表示・移動・ウィンドウ・ヘルプ）。項目の右に今のキーが出て、設定でキーの割り当てを変えると、メニューのキーも変わります。使えない場面では灰色になります。ツールの切り替え（<kbd>P</kbd>・<kbd>E</kbd> などの 1 文字のキー）はメニューに出さず、ツールバーのボタンに出します</li>
+<li>Jotteo が動いている間は、Dock のアイコンを副ボタンでクリック（2 本指でクリック）すると、「新規ノート」「クイックノート」を選べます</li>
+<li>Finder で .jotteo・.jotteolib・.jotteotpl をダブルクリックするか、Dock のアイコンにファイルを落とすと、Jotteo で開きます。PDF・画像は「このアプリケーションで開く」から新しいノートとして取り込めます</li>
+</ul>
+<h3>キーボード</h3>
+<ul>
+<li>キーボードのショートカットは、このページの <kbd>Ctrl</kbd> を <kbd>⌘</kbd>（Command）に、<kbd>Alt</kbd> を <kbd>⌥</kbd>（Option）に読み替えてください。アプリの中では「⇧⌘N」のように Mac の書き方で出します</li>
+<li>Windows と違うキー: ヘルプは <kbd>⌘</kbd>+<kbd>?</kbd>、ショートカットの一覧は <kbd>⌘</kbd>+<kbd>/</kbd>、全画面は <kbd>⌃</kbd>+<kbd>⌘</kbd>+<kbd>F</kbd>、ページの履歴で戻る・進むは <kbd>⌘</kbd>+<kbd>[</kbd>・<kbd>⌘</kbd>+<kbd>]</kbd>、前・次のページは <kbd>⌘</kbd>+<kbd>↑</kbd>・<kbd>⌘</kbd>+<kbd>↓</kbd>、やり直しは <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>Z</kbd>、次・前のタブは <kbd>⌃</kbd>+<kbd>Tab</kbd>・<kbd>⌃</kbd>+<kbd>⇧</kbd>+<kbd>Tab</kbd>、削除は <kbd>delete</kbd>、アプリを終えるのは <kbd>⌘</kbd>+<kbd>Q</kbd></li>
+<li>キーの割り当ては、Windows と同じく設定の「キーボードショートカット」で変えられます。<kbd>⌘</kbd>+<kbd>Q</kbd>・<kbd>⌘</kbd>+<kbd>H</kbd> など macOS が使うキーは割り当てられません</li>
+<li>ほかのアプリを使っているときにクイックノートを作るキーも、Windows と同じく「アプリの外から」で割り当てられます（<a href="#global-shortcut">アプリの外から作る</a>）。Mac では、<kbd>⌃</kbd><kbd>⌥</kbd>・<kbd>⌃</kbd><kbd>⇧</kbd>・<kbd>⌥</kbd><kbd>⇧</kbd>・<kbd>⇧</kbd><kbd>⌘</kbd>・<kbd>⌥</kbd><kbd>⌘</kbd> のどれかと、英字・数字・<kbd>F1</kbd>〜<kbd>F12</kbd> を組み合わせます</li>
+</ul>
+<h3>トラックパッドとマウス</h3>
+<ul>
+<li>トラックパッドのクリック・ドラッグは、マウスの左ボタンと同じです。選んでいるツールで書けます（書きたくないときは、設定の「ペンと入力」の「マウス・トラックパッドで書く」をオフにします）</li>
+<li>2 本指でスクロール、ピンチでズーム、2 本指でクリックするとメニューです（<kbd>⌃</kbd> クリックも同じ）。<kbd>⌘</kbd>+スクロールでもズームします</li>
+<li>投げ縄の四角い範囲の選択は、<kbd>⌥</kbd> を押しながらドラッグします</li>
+</ul>
+<h3>ペンタブレットと Sidecar の Apple Pencil</h3>
+<ul>
+<li>ペンタブレット（Wacom など）で書くと、筆圧と傾きが効きます。ペンの消しゴム側で触れると消しゴムになり、設定の「ペンの消しゴム端」に従います。ペンのサイドスイッチは、タブレットのドライバーで割り当てた動作になります</li>
+<li>iPad を Sidecar で Mac の画面にしたときは、Apple Pencil で筆圧付きで書けます。Sidecar の設定で「Apple Pencil でのダブルタップを有効にする」をオンにすると、ダブルタップが設定の「ペンのダブルタップ」に従います</li>
+</ul>
+<h3>ウィンドウと全画面</h3>
+<ul>
+<li>タブとウィンドウは Windows と同じく Jotteo の中のタブの帯で扱います。最後のウィンドウを閉じると、Jotteo を終えます</li>
+<li><kbd>⌃</kbd>+<kbd>⌘</kbd>+<kbd>F</kbd> かメニューの「フルスクリーンにする」で、ヘッダーやパネルを隠した全画面になります。タイトルバーの緑のボタンでは、ウィンドウを広げるだけです</li>
+<li>外部ディスプレイ（AirPlay で映した画面も）があると、プレゼン表示でそこにページだけを出します（<a href="#presentation">プレゼン表示</a>）</li>
+</ul>
+<h3>スクリーンショット・ノートのロック・録音</h3>
+<ul>
+<li>キャンバスのメニューの「スクリーンショットを挿入」で、範囲を選んで撮り、押した位置に置きます。初めて押したときは macOS が「画面収録」の許可を聞くので、許可してからもう一度押してください</li>
+<li>ノートのロックは、Windows Hello の代わりに Touch ID（Touch ID のない Mac では Mac のログインパスワード）で解けます。設定の行の名前は「Touch ID で解除する」です</li>
+<li>初めて録音するときに、macOS がマイクの許可を聞きます。許可しなかったときは、システム設定の「プライバシーとセキュリティ」→「マイク」で Jotteo をオンにしてください。録音している間は、操作がなくても Mac をスリープさせません（蓋を閉じたときは眠ります）</li>
+</ul>
+<h3>手書きの認識</h3>
+<p>手書きの認識・画像の文字の読み取り・手書きを整える・図を清書は、Mac の中だけで行います（macOS の Vision を使います）。選んだ言語の手書きを macOS が認識できないときは、設定の「文字の認識」にそのことを出し、英語の手書きだけを認識します。Windows・iPad で認識した結果は、そのまま検索に使えます。</p>
+<h3>Mac にないもの</h3>
+<ul>
+<li>保存場所の変更、カメラで撮る、Word・PowerPoint の文書の読み込み（下）、低遅延描画、ペンのサイドボタン・トップボタンの設定、ペンの触覚フィードバック、指の操作（ペンのみで書く・2 本指タップで元に戻す）、言語パックの案内</li>
+</ul>
+<h3>ノートの保存場所と、Jotteo を削除したとき</h3>
+<ul>
+<li>ノートは Mac の中の Jotteo の場所（<code>~/Library/Containers/io.github.liris.jotteo/Data/Library/Application Support/Jotteo/</code>）に保存します。保存場所は変えられません</li>
+<li>Jotteo をゴミ箱に入れて削除しても、ノートは Mac の中に残ります。もう一度入れると、同じノートが出ます。ノートも消したいときは、Finder で上の場所のフォルダを消してください</li>
+<li>Mac を替えるときは、設定の「バックアップ」で .jotteolib にバックアップし、新しい Mac で「復元…」してください</li>
+</ul>
+<h3>自動バックアップの保存先</h3>
+<ul>
+<li>設定の「バックアップ」で「自動バックアップ」をオンにする（または「保存先」の「変更…」を押す）と、フォルダを選ぶ画面が出ます。iCloud Drive などの同期フォルダを選ぶと、クラウドにも写しが残ります</li>
+<li>選んだフォルダは Jotteo が覚えておき、次に起動したときも同じフォルダに書きます</li>
+<li>外付けのディスクを外した・フォルダを消したなどで書けないときは、「最後のバックアップ」に「保存先のフォルダが見つかりません」と出ます。フォルダを選び直してください</li>
+<li>Jotteo のデータのフォルダの中（上の保存場所のある <code>Containers</code> の中）は選べません</li>
+<li>ファイル名は「Jotteo 自動バックアップ &lt;Mac の名前&gt; 日付 時刻.jotteolib」です。Mac の名前は、システム設定の「一般」→「共有」の名前です。古いものを消すのは、同じ Mac の自動バックアップだけです</li>
+</ul>
+<h3>Word・PowerPoint の文書</h3>
+<ul>
+<li>Mac 版では、Word・PowerPoint の文書は読み込めません。Word・PowerPoint（または Pages・Keynote）で PDF に書き出してから、PDF を読み込んでください</li>
+<li>ファイルを選ぶ画面には Word・PowerPoint の文書は出ません。ライブラリやノートにドラッグ＆ドロップすると、「この文書は読み込めませんでした。Word・PowerPoint で PDF に書き出してから読み込んでください。」と出ます（一緒にドロップした PDF・画像は読み込みます）</li>
+</ul>
+</section>
+
 <section id="screens">
 <h2>画面の見方</h2>
 <h3>ライブラリ</h3>
@@ -115,7 +184,7 @@
 <tr><td>ペンで上からぐしゃぐしゃと書く</td><td>その下の線と図形を消す（設定の「ぐしゃぐしゃ書きで消す」をオンにしたとき。<a href="#scribble">ぐしゃぐしゃ書きで消す</a>）</td></tr>
 <tr><td>ペンのトップボタンを押す（Surface ペンなど）</td><td>クイックノートを作る</td></tr>
 <tr><td>ペンのトップボタンをダブルクリック</td><td>消しゴムと切り替え（設定の「ペンのダブルタップ」で直前のツールにも）</td></tr>
-<tr><td>指 1 本でドラッグ</td><td>スクロール</td></tr>
+<tr><td>指 1 本でドラッグ</td><td>スクロール（払うと、離した後も少し進んで止まります。触れると止まります）</td></tr>
 <tr><td>指 2 本でピンチ・ドラッグ</td><td>ズーム・スクロール</td></tr>
 <tr><td>指 2 本でタップ</td><td>元に戻す</td></tr>
 <tr><td>指 3 本でタップ</td><td>やり直し</td></tr>
@@ -252,7 +321,7 @@
 <li><strong>ページへ移動</strong>: 右下の「2 / 12」を押すか <kbd>Ctrl</kbd>+<kbd>G</kbd> で番号を入力。<kbd>PageUp</kbd> / <kbd>PageDown</kbd> で前後のページへ</li>
 <li><strong>戻る・進む</strong>: 目次・サムネイル・しおり・ページ番号・PDF のリンク・ページ内リンクで別のページへ移った後は、<kbd>Alt</kbd>+<kbd>←</kbd> か左下の「戻る」で元のページへ戻れます（<kbd>Alt</kbd>+<kbd>→</kbd> で進む）</li>
 <li><strong>しおり</strong>: ページの右上のリボンか <kbd>Ctrl</kbd>+<kbd>B</kbd>。ページ一覧の「しおり」タブに並びます</li>
-<li><strong>表示倍率</strong>: 25〜800%。右下の倍率を押すと「幅に合わせる」「ページ全体」「100%（実寸）」を選べます</li>
+<li><strong>表示倍率</strong>: 25〜800%。右下の倍率を押すと「幅に合わせる」「ページ全体」「100%（実寸）」を選べます。100% では、画面が知らせる物理の大きさに合わせて、ページを紙と同じ大きさで出します（A4 の幅が画面の上で約 21 cm。大きさを知らせないディスプレイ・プロジェクターでは近い大きさ）。ウィンドウを別の画面へ動かすと、その画面に合わせ直します</li>
 <li><strong>スクロール方向</strong>: ヘッダーの「その他」→「スクロール方向」で、縦に続けて見るか、横に 1 ページずつめくるかをノートごとに選びます。横のときは、指で払う・<kbd>←</kbd> / <kbd>→</kbd> キーでめくります。新しく開くノートの既定は、設定の「ノートとページ」で選びます</li>
 <li><strong>見開き表示</strong>: ヘッダーの「その他」→「見開き」で、2 ページを左右に並べて見ます。「1 ページ目を単独で表示」を入れると、1 ページ目だけを右に置き、2-3 ページ、4-5 ページと組みます。設定の「ノートとページ」の「見開き表示」でも切り替えられます（すべてのノートに効きます）</li>
 <li><strong>ノート内検索</strong>（<kbd>Ctrl</kbd>+<kbd>F</kbd>）: テキストボックス・手書き・PDF の文字・画像の中の文字を探して、ページ上で黄色く示します</li>
@@ -351,7 +420,7 @@
 <h3>別のウィンドウで開く</h3>
 <p>ノートを右クリック →「新しいウィンドウで開く」か、選んで <kbd>Shift</kbd>+<kbd>Enter</kbd> で、ノートを別のウィンドウで開きます。2 冊を並べて見比べたり、ページを写したりできます。ウィンドウを閉じるときは <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>W</kbd> を押します。設定の「起動時の画面」を「閉じたときのウィンドウ」にすると、次に起動したとき、前に開いていたウィンドウとタブとページを元どおりに開きます。</p>
 <h3 id="lock">ノートをロックする</h3>
-<p>人に見られたくないノートは、パスワードでロックできます。ライブラリでノートを右クリック →「ロック」か、ノートの画面のヘッダーの「その他」→「ロック」でロックします。初めてのときは、パスワード（4〜128 文字）を決めます。パスワードはライブラリで 1 つで、どのノートのロックにも同じものを使います。</p>
+<p>人に見られたくないノートは、パスワードでロックできます。ライブラリでノートを右クリック →「ロック」か、ノートの画面のヘッダーの「その他」→「ロック」でロックします。初めてのときは、パスワード（4〜128 文字）を決めます。パスワードはライブラリで 1 つで、どのノートのロックにも同じものを使います。パスワードの欄では日本語入力を使わず、入力ソースが日本語のままでも、打った英数字がそのまま入ります。</p>
 <p><strong>ロックは画面での保護です。ノートのファイルは暗号化しません。</strong>ロックしたノートを Jotteo の画面に出さないようにするもので、PC の中のファイルを直接読まれることは防げません。</p>
 <ul>
 <li><strong>開く</strong>: ロックしたノートを開くときは、パスワードか Windows Hello（PIN・顔・指紋など）で解除します。解除したノートは、そのノートのタブをすべて閉じる・アプリを終える・Windows をロックするまで、解除したままです</li>
@@ -361,6 +430,7 @@
 <li>.jotteo への書き出し・複製・版から取り出したノートには、ロックは付きません。バックアップ（.jotteolib）には、ロックしたまま入ります</li>
 <li><strong>パスワードを忘れたとき</strong>: 設定の「ノートとページ」の「ノートのロック」で「パスワードを変更…」を押し、Windows Hello で確かめて決め直せます。ノートは暗号化していないので、決め直してもノートは失われません。Windows Hello を使えない PC では決め直せないので、Windows の設定で Windows Hello（PIN など）を設定しておいてください</li>
 <li>解除に Windows Hello を使いたくないときは、設定の「Windows Hello で解除する」をオフにします（パスワードを忘れたときの決め直しには、オフでも Windows Hello を使えます）</li>
+<li><strong>「パスワードが違います」と出るとき</strong>: Windows 版の v1.1・v1.2 で、設定の「パスワードを設定…」か「パスワードを変更…」から決めた・変えたパスワードは、不具合で 1 文字が 2 回ずつ入っていました（「abc」と打つと「aabbcc」）。そのパスワードでロックを解くときは、各文字を 2 回ずつ打ってください（決めたときに欄へ貼り付けた場合は、同じ文字を 2 回続けて貼り付けます）。解けたら、設定の「パスワードを変更…」で決め直してください（今のパスワードの欄にも同じように入れるか、Windows Hello で確かめます）</li>
 </ul>
 <h3>ゴミ箱</h3>
 <p>削除したノート・フォルダはゴミ箱に入り、30 日後に完全に削除されます（期間は設定で 7 日・90 日・無期限にも変えられます）。削除した直後なら、画面の下の「元に戻す」で戻せます。ゴミ箱では、項目ごとに元に戻す・完全に削除ができます。</p>
@@ -380,7 +450,7 @@
 <h3>手書きの認識</h3>
 <p>書いた文字は、裏で自動的に読み取って検索に使います。読み取りは Windows の手書き認識を使い、この PC の中だけで行います。ノートの内容が外部へ送られることはありません。</p>
 <ul>
-<li>設定の「文字の認識」で、オン・オフ、認識する言語（日本語・英語・日本語＋英語）、処理の進み具合を確かめられます</li>
+<li>設定の「文字の認識」で、オン・オフ、認識する言語、処理の進み具合を確かめられます（<a href="#languages">表示言語と認識する言語</a>）</li>
 <li>Windows にその言語の手書きの言語パックがないと認識できません。設定に案内が出たら「言語の設定を開く」から追加してください</li>
 <li>読み取った文字は画面に出ません。崩れた字や読み違えた字は見つからないことがあります</li>
 </ul>
@@ -426,6 +496,7 @@
 <li>Word の見出しはノートの目次になりません</li>
 <li>iPad の表示で開けない文書（一部のマクロ入り・テンプレートの形式など）、パスワード付きの文書、壊れた文書は「読み込めませんでした」と出ます</li>
 </ul>
+<p>Mac 版では、Word・PowerPoint の文書は読み込めません。Word・PowerPoint（または Pages・Keynote）で PDF に書き出してから読み込んでください（<a href="#mac">Mac で使うとき</a>）。</p>
 <h3>ノートに PDF のページを足す</h3>
 <p>ページ一覧の下の「PDF を挿入」（末尾）、ページのメニューの「後ろに PDF を挿入」、ノートへの PDF のドラッグ＆ドロップで、今のノートにページを足せます。白紙のページは、普通のページの追加で間に入れられます。</p>
 <h3>PDF の文字とリンク</h3>
@@ -502,6 +573,13 @@
 <li><strong>バックアップ</strong>: 自動バックアップ（保存先・頻度・保持する世代数）、バックアップに設定も含める、ライブラリのバックアップと復元</li>
 <li><strong>キーボードショートカット</strong>: アプリの外から使うキー（クイックノート）、ショートカットの一覧と、キーの割り当ての変更（<a href="#shortcuts">キーボードショートカット</a>）</li>
 <li><strong>このアプリについて</strong>: バージョン、オープンソースライセンス、プライバシーポリシー、使い方の案内（初回起動時の案内をもう一度見る）、ヘルプ、サポート、ログ</li>
+</ul>
+<h3 id="languages">表示言語と認識する言語</h3>
+<ul>
+<li><strong>表示言語</strong>: 設定の「一般」の「言語」で、「OS に従う」・日本語・English・한국어・繁體中文 から選べます。変えるとすぐ切り替わります。「OS に従う」では、OS の言語の一覧を上から見て、日本語・英語・韓国語・中国語（繁体字。台湾・香港・マカオを含む）のうち最初に当たるものを使い、どれでもなければ英語にします。中国語（簡体字）には繁体字を出さず、一覧の次の言語を見ます。iPad では、iPad の設定 &gt; Jotteo &gt; 言語 で変えます</li>
+<li><strong>認識する言語</strong>: 設定の「文字の認識」の「認識する言語」で、手書きと画像の文字を読み取る言語を、「OS に従う」・日本語・英語・日本語＋英語・韓国語・韓国語＋英語・中国語（繁体字）・中国語（繁体字）＋英語 から選べます。「＋英語」は両方の言語で読み取り、どちらの結果でも検索で見つかります。「OS に従う」は、Windows の表示言語（iPad・Mac では Jotteo の表示言語）が日本語・韓国語・中国語（繁体字）ならその言語と英語、それ以外は英語です。言語を変えると、すべてのページを読み取り直します</li>
+<li><strong>使えないとき</strong>: Windows にその言語の手書きの言語パックや「光学式文字認識」がないときは、設定の「文字の認識」に案内が出ます（<a href="#search">検索と文字の認識</a>）。iPad・Mac の OS がその言語の手書きを認識できないときは、そのことを出し、英語の手書きだけを認識します</li>
+<li>韓国語の手書きは、語の間に空白を入れて読み取ります。「テキストに変換」「手書きを整える」は、英語でない言語の結果があればそれを使います</li>
 </ul>
 </section>
 
@@ -612,7 +690,7 @@
 <p><strong>ロックのパスワードを忘れました。</strong><br>
 設定の「ノートとページ」の「ノートのロック」で「パスワードを変更…」を押し、今のパスワードの代わりに Windows Hello（PIN・顔・指紋など）で確かめると、決め直せます。決め直しても、ノートは失われません。</p>
 <p><strong>Word や PowerPoint の文書を読み込めません。</strong><br>
-Office 文書の読み込みには、Microsoft Office（Word・PowerPoint）が入った PC が要ります。Jotteo は、PC の Word・PowerPoint で文書を PDF に変えて取り込みます。Excel などほかの文書は読み込めません（<a href="#office">Word・PowerPoint の文書を読み込む</a>）。</p>
+Office 文書の読み込みには、Microsoft Office（Word・PowerPoint）が入った PC が要ります。Jotteo は、PC の Word・PowerPoint で文書を PDF に変えて取り込みます。Excel などほかの文書は読み込めません（<a href="#office">Word・PowerPoint の文書を読み込む</a>）。Mac 版では Word・PowerPoint の文書は読み込めないので、PDF に書き出してから読み込んでください。</p>
 <p><strong>カメラで撮れません。</strong><br>
 Windows の設定の「プライバシーとセキュリティ」→「カメラ」で、カメラへのアクセスがオンになっているか確かめてください。</p>
 <p><strong>テキストボックスや画像が消しゴムで消えません。</strong><br>
